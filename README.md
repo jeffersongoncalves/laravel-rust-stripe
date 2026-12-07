@@ -2,6 +2,10 @@
 
 # Laravel Rust Stripe
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-stripe?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-stripe/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-stripe/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-stripe/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-stripe?style=flat-square)](LICENSE.md)
+
 [Stripe](https://stripe.com/) API client for [Laravel for Rust](https://laravel.com/rust): customers, subscriptions, products, prices, Checkout sessions, billing portal, invoices, payment intents, events, and webhook signature verification.
 
 Rust port of [jeffersongoncalves/laravel-stripe](https://github.com/jeffersongoncalves/laravel-stripe). Every failure is an `Err`: missing required arguments are caught before sending, and Stripe errors carry `error.code`. Writes go out as Stripe's bracketed form fields (`items[0][price]=..`), built from plain `serde_json` values.
