@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-stripe](https://github.com/jeffersongon
 
 ```toml
 [dependencies]
-laravel-rust-stripe = { git = "https://github.com/jeffersongoncalves/laravel-rust-stripe" }
+laravel-rust-stripe = "0.1"
 ```
 
 ```rust
