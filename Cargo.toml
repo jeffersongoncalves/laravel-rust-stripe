@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-stripe"
+name = "jeffersongoncalves-laravel-rust-stripe"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Stripe API client for Laravel for Rust: customers, subscriptions,
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-stripe"
 keywords = ["laravel", "stripe", "payments", "billing", "subscriptions"]
+
+[lib]
+name = "laravel_rust_stripe"
 
 [dependencies]
 hex = "0.4.3"
